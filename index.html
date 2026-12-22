@@ -67,7 +67,7 @@ main :focus-visible{outline-color:var(--ink)}
 .hero>.wrap{position:relative;padding-block:26px 30px}
 .notice{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;padding:12px 18px;background:#fff;color:var(--ink);border-inline-start:6px solid var(--gold);font-size:14px;line-height:1.6}
 .slides{display:grid}
-.slide{grid-area:1/1;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;min-height:400px;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}
+.slide{grid-area:1/1;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;min-height:400px;padding-block:32px;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}
 .slide.on{opacity:1;visibility:visible}
 .slide :is(h1,h2){font-size:clamp(42px,6vw,80px)}
 .slide p{margin:18px 0 26px;max-width:46ch;font-size:17px}
@@ -82,6 +82,8 @@ main :focus-visible{outline-color:var(--ink)}
 .dots button{width:32px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center;color:#fff}
 .dots i{width:12px;height:12px;border-radius:50%;background:#ffffff80}
 .dots [aria-current=true] i{background:#fff;transform:scale(1.25)}
+
+.notice .admin{flex-basis:100%}
 
 /* Overview */
 section{padding:76px 0}
@@ -218,7 +220,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
 </header>
 
 <div class="hero" id="top"><div class="wrap">
-<div class="notice" role="note"><strong data-t="noticeTitle">Preview: this page is awaiting requirements</strong><span data-t="noticeText">To finish it, we need the approved branch details, ordering link, menu and food photos.</span></div>
+<div class="notice" role="note"><strong data-t="noticeTitle">Preview: this page is awaiting requirements</strong><span data-t="noticeText">To finish it, we need the approved branch details, ordering link, menu and food photos.</span><span class="admin" data-t="noticeAdmin">There is also an admin dashboard to control this page. It is hidden for now, until we receive the requirements.</span></div>
 <div class="slides" id="slides">
 <div class="slide on"><div><h1 data-t="s1h">Better &amp; bigger. We slice it.</h1><p data-t="s1p">New York style pizza in Egypt, known for generous slices and bold combinations.</p><a class="cta" href="https://pizzastationeg.com/" target="_blank" rel="noopener" data-t="order">Order now</a></div><svg class="art" viewBox="0 0 400 400" aria-hidden="true"><use href="#pie"/></svg></div>
 <div class="slide"><div><h2 data-t="s2h">Offers &amp; promotions</h2><p data-t="s2p">Offers and availability can change. See the current deals on the official ordering site.</p><a class="cta" href="https://pizzastationeg.com/" target="_blank" rel="noopener" data-t="s2b">See offers</a></div><svg class="art" viewBox="0 0 400 400" aria-hidden="true"><use href="#slice"/></svg></div>
@@ -289,7 +291,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
 <script>
 const ORDER='https://pizzastationeg.com/';
 const AR={skip:'انتقل إلى المحتوى',uOrder:'الطلب أونلاين',uLoc:'الفروع',uHot:'الخط الساخن',nHome:'الرئيسية',nAbout:'من نحن',nMenu:'القائمة',nVideos:'الفيديوهات',nBranches:'الفروع',nWork:'اعمل معنا',nContact:'اتصل بنا',menuBtn:'القائمة',search:'ابحث عن فرع',
-noticeTitle:'معاينة: هذه الصفحة في انتظار المتطلبات',noticeText:'لاستكمالها نحتاج إلى بيانات الفروع المعتمدة ورابط الطلب والقائمة وصور الأطعمة.',
+noticeTitle:'معاينة: هذه الصفحة في انتظار المتطلبات',noticeText:'لاستكمالها نحتاج إلى بيانات الفروع المعتمدة ورابط الطلب والقائمة وصور الأطعمة.',noticeAdmin:'توجد أيضًا لوحة تحكم لإدارة هذه الصفحة، وهي مخفية حاليًا لحين استلام المتطلبات.',
 s1h:'أفضل وأكبر. إحنا بنقطّعها.',s1p:'بيتزا على الطريقة النيويوركية في مصر، تشتهر بشرائحها السخية وتوليفاتها المميزة.',order:'اطلب الآن',s2h:'العروض والخصومات',s2p:'قد تتغير العروض والتوافر. شاهد العروض الحالية على منصة الطلب الرسمية.',s2b:'شاهد العروض',s3h:'افتتح فرعًا في منطقتك',s3p:'مهتم بالامتياز التجاري لبيتزا ستيشن؟ أرسل استفسارك لفريقنا.',s3b:'استفسار الامتياز',tHot:'الخط الساخن',tSince:'تأسست عام 2002',
 oSmall:'بيتزا ستيشن',oBig:'نبذة عنا',o1:'تقدم بيتزا ستيشن بيتزا على الطريقة النيويوركية في مصر، وتشتهر بشرائحها السخية وتوليفاتها المميزة.',o2:'تصف العلامة بيتزا ستيشن بأنها أول مطعم بيتزا على طريقة نيويورك في مصر.',findBranch:'اعثر على فرع',hSmall:'في لمحة',hBig:'أبرز المعلومات',st1:'سنة التأسيس',st2:'الفروع المدرجة',st3:'المدن',st4n:'نيويورك',st4:'ستايل بيتزا',st5n:'كبيرة',st5:'شرائح سخية',st6:'الخط الساخن',
 pH:'اختيارات من قائمتنا',pP:'بعض أصناف بيتزا ستيشن المفضلة. تحقق من منصة الطلب لمعرفة التوافر والأسعار الحالية.',pB:'القائمة الكاملة',view:'شاهد على منصة الطلب',pizza:'بيتزا',meal:'وجبة',
