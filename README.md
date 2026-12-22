@@ -6,6 +6,6 @@ A static, bilingual (English and Arabic) landing page. There is no backend, data
 - `privacy.html`: privacy notice
 - `og-image.png`: preview image for shared links
 
-Open `index.html` in a browser, or upload these files to any static host such as GitHub Pages.
+Open `index.html` in a browser, or import this repository into Vercel (Framework Preset: Other, no build command, root directory `./`).
 
 Once the final domain is known, change `og:image` in `index.html` to a full `https://` URL so link previews work.
